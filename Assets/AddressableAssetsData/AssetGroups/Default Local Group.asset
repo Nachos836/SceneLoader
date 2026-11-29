@@ -20,19 +20,25 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0b33f5564bf8aa442a06026967a59549
     m_Address: Assets/Sample/SecondScene.unity
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2494a01638c337c40b6e0af81d54bbb9
     m_Address: Assets/Sample/FirstScene.unity
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: a9218a0dfe2e6874e83858e68b3b339a, type: 2}
   m_SchemaSet:
     m_Schemas:
     - {fileID: 11400000, guid: 3a9a75635a2afe441ba6d1db877194ab, type: 2}
     - {fileID: 11400000, guid: 981ef307f0cd105408449eaeb31ba02e, type: 2}
+    m_SchemaDisplayOrder: []
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1
